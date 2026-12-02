@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Jussana Paim
+# 👋 Hi, I'm Jussana Paim or jussanarte!
 
 ### 💻 Engineering Informatics Student | Software Development & UI/UX Design
 
